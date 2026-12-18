@@ -12,7 +12,7 @@
   <p align="center">
     ProDER: A Continual Learning Approach for Fault Classification and Localization in Evolving Smart Grids
     <br />
-    <a href="???"><strong>Paper Revised in Neural Computing and Applictions»</strong></a>
+    <a href="https://link.springer.com/article/10.1007/s00521-026-12737-1"><strong>Neural Computing and Applictions»</strong></a>
     <br />
     <br />
     <a href="https://www.dei.unipd.it/persona/1373bd29c9ef0140e39d53ec9add14d2">Emad Efatinasab</a>
