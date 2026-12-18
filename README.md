@@ -38,14 +38,15 @@
 Please, cite this work when referring to the paper.
 
 ```
-@misc{efatinasab2026prodercontinuallearningapproach,
-      title={ProDER: A Continual Learning Approach for Fault Prediction in Evolving Smart Grids}, 
-      author={Emad Efatinasab and Nahal Azadi and Davide Dalle Pezze and Gian Antonio Susto and Chuadhry Mujeeb Ahmed and Mirco Rampazzo},
-      year={2026},
-      eprint={2511.05420},
-      archivePrefix={arXiv},
-      primaryClass={cs.LG},
-      url={https://arxiv.org/abs/2511.05420}, 
+@article{efatinasab2027proder,
+  title={ProDER: a continual learning approach for fault classification and localization in evolving smart grids},
+  author={Efatinasab, Emad and Azadi, Nahal and Pezze, Davide Dalle and Susto, Gian Antonio and Ahmed, Chuadhry Mujeeb and Rampazzo, Mirco},
+  journal={Neural Computing and Applications},
+  volume={39},
+  number={1},
+  pages={5},
+  year={2027},
+  publisher={Springer}
 }
 ```
 <div id="abstract"></div>
